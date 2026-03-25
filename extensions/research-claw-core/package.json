@@ -1,0 +1,14 @@
+{
+  "name": "research-claw-core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "openclaw": {
+    "id": "research-claw-core",
+    "name": "Research-Claw Core",
+    "description": "科研龙虾核心插件"
+  }
+}
